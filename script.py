@@ -11,7 +11,7 @@ import historical_fundamental_scores
 STOCKS = [
     
     "MA", "MSFT", "GOOGL", "SPGI", "PGR", "AXP", "DUOL", "AAPL", "ABBV", "ADBE",
-    "ADP", "ADSK", "AME", "AMZN", "ANET", "APH", "APP", "AVGO", "AXON", "AZO",
+    "ADP", "ADSK", "AME", "AMZN", "ANET", "APH", "APP", "AVGO", "AZO",
     "BKNG", "BLK", "BMI", "BRO", "BR", "BRK-B", "BSX", "CB", "CDNS", "CME",
     "CMG", "COST", "CPRT", "CRM", "CSGP", "CTAS", "DHR", "DT", "ECL", "ETN",
     "EW", "FAST", "FICO", "FTNT", "GGG", "GS", "GWW", "HD", "HEI", "HLT",
